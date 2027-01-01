@@ -8,6 +8,25 @@ Simply MinUI is an independent, free, non-commercial fork of Shaun Inman's MinUI
 
 It builds on the simplicity of the original MinUI experience, introducing a refined interface and carefully considered features without adding unnecessary complexity.
 
+## Screenshots
+
+Captured on the Anbernic RG SP running Simply MinUI 1.0.0.
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/images/screenshots/collections-light.png" alt="Collections · Light" width="360"><br><sub>Collections · Light</sub></td>
+    <td align="center" width="50%"><img src="docs/images/screenshots/focus-mode-games-light.png" alt="Focus Mode · curated games" width="360"><br><sub>Focus Mode · curated games</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/images/screenshots/recently-played-dark.png" alt="Recently Played · Dark" width="360"><br><sub>Recently Played · Dark</sub></td>
+    <td align="center" width="50%"><img src="docs/images/screenshots/recently-played-light.png" alt="Recently Played · Light" width="360"><br><sub>Recently Played · Light</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/images/screenshots/system-settings-dark.png" alt="System settings · Dark" width="360"><br><sub>System settings · Dark</sub></td>
+    <td align="center" width="50%"><img src="docs/images/screenshots/system-settings-light.png" alt="System settings · Light" width="360"><br><sub>System settings · Light</sub></td>
+  </tr>
+</table>
+
 ## Design philosophy
 
 Simply MinUI is designed around the games, not the interface.
