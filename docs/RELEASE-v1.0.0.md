@@ -1,23 +1,89 @@
 # Simply MinUI 1.0.0
 
-Simply MinUI adapts Shaun Inman's MinUI for the Anbernic RG SP with BaseOS 1.7.2. It is an independent, free, non-commercial community project.
+The first release of Simply MinUI, bringing a refined MinUI experience to the Anbernic RG SP.
 
-- Collections shows the full library and keeps up to 12 unique, launchable games in Recently Played.
-- Focus Mode switches to a curated game list without clearing saved selections.
-- Dark and Light appearances use the same controls, layout and typography.
-- System includes Date & Time and About. The existing MinUI launch, save and resume workflows are preserved.
-- The optional 720 × 480 boot logo can replace the BaseOS logo on TF1. TF2 starts directly into the Launcher or resumes the saved game.
+Built around the original MinUI philosophy of simplicity, with carefully considered additions that keep the focus on playing games.
 
-## Clean installation
+## What's new
 
-Clean installation and the optional TF1 boot logo passed physical acceptance on Anbernic RG SP with BaseOS 1.7.2 and a spare TF2. Obtain the official BaseOS 1.7.2 image for RG SP separately. Copy the complete TF2 package, including the hidden `.system` folder, onto a spare card. The optional logo is installed manually using the instructions in the package.
+### Interface
 
-Upgrade migration and rollback were deferred and remain unverified for this release. Individual executable replacement is unsupported. The package excludes ROMs, BIOS, saves, private user data and the BaseOS image.
+- Refined Inter typography throughout.
+- Consistent layouts, spacing and navigation.
+- Dark and Light appearances.
+- Improved battery, volume and brightness indicators.
 
-## Compatibility and verification
+### Game library
 
-Game launch and resume passed in the same handset session. No defects were reported. The game and core were not recorded, so the result does not establish compatibility for any particular core or title. Other hardware and OS versions remain unverified. HDMI, RTC-capable games, comparative performance measurements and timed endurance remain deferred. Technical acceptance is complete. Public distribution remains pending clearance and approval.
+- Collections organised by system.
+- Recently Played, retaining up to 12 unique games.
+- Focus Mode for creating a curated collection of favourite games.
+- Persistent game selections when switching Focus Mode on and off.
 
-## Provenance
+### System
 
-The private candidate uses feature-locked source commit `e41e001bb5b3239253dbc0ee857c9f83df0ccb90` with approved Simply MinUI 1.0.0 build metadata. The upstream MinUI baseline is `dbf89435a5179788418ff3573042cf9c7e75d9e0`. The proposed release tag is `v1.0.0`. Credit goes to Shaun Inman, the original MinUI contributors and the wider MinUI community. [Project repository](https://github.com/SimplyTui/simply-minui) · [Original MinUI](https://github.com/shauninman/MinUI) · [BaseOS 1.7.2](https://github.com/pvaibhav/BaseOS/releases/tag/v1.7.2)
+- Dedicated System menu.
+- Appearance settings.
+- Focus Mode settings.
+- Date & Time settings.
+- About screen with launcher, operating system and device information.
+
+### Gameplay
+
+- Familiar MinUI gameplay controls.
+- Save states and quicksave.
+- Automatic game resume.
+- Refined in-game indicators.
+
+### Startup
+
+- Optional Simply MinUI boot logo.
+- Direct startup into the launcher or previously saved game.
+- No additional frontend splash screen.
+
+## Compatibility
+
+| Device | Operating system |
+| --- | --- |
+| Anbernic RG SP | BaseOS 1.7.2 |
+
+Other devices and operating system versions have not been verified.
+
+## Installation
+
+Simply MinUI uses a two-card configuration:
+
+- **TF1:** BaseOS 1.7.2
+- **TF2:** Simply MinUI 1.0.0
+
+A complete TF2 installation package is planned for distribution through [GitHub Releases](https://github.com/SimplyTui/simply-minui/releases).
+
+For installation instructions, see the [Installation Guide](INSTALL.md).
+
+ROMs, BIOS files, saves and the BaseOS image are not included.
+
+## Known limitations
+
+- A fresh TF2 installation is recommended.
+- Upgrade migration and rollback have not been verified.
+- Incremental updates are not supported.
+- HDMI output and RTC-dependent games have not been fully verified.
+- Individual game compatibility and long-duration performance have not been comprehensively tested.
+
+## Acknowledgements
+
+Simply MinUI builds on the original work of [Shaun Inman](https://github.com/shauninman) and the [MinUI](https://github.com/shauninman/MinUI) project.
+
+Thank you to the wider MinUI community, emulator developers and the contributors behind BaseOS, NextUI, MinUI Zero and MyMinUI.
+
+See [Attribution and Licences](ATTRIBUTION.md) for further information.
+
+## Release availability
+
+Development and hardware acceptance testing are complete. The complete TF2 installation package is awaiting redistribution clearance.
+
+---
+
+Simply MinUI is an independent, free, non-commercial community project.
+
+**Less distraction. More playing.**
