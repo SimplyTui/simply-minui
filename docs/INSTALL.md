@@ -1,14 +1,64 @@
-# Simply MinUI 1.0.0 · Private candidate
+# Simply MinUI – Installation Guide
 
-For Product Owner review on the Anbernic RG SP with BaseOS 1.7.2 on TF1. Obtain the RG SP image from the official release if needed. Keep the approved TF2 card and a full Finder backup available. [BaseOS 1.7.2](https://github.com/pvaibhav/BaseOS/releases/tag/v1.7.2)
+Simply MinUI is designed for the Anbernic RG SP running BaseOS 1.7.2.
 
-## Clean install
+## Requirements
 
-1. Use a spare formatted TF2. Open the candidate's `TF2` folder in Finder and reveal hidden items with Command–Shift–Period.
-2. Copy everything **inside** `TF2` to the root of the spare card, including `.system`. The private ZIP provides an equivalent copy. Keep this Review folder on the Mac.
-3. Add your own ROMs and BIOS where needed. Eject TF2 and insert it with the handset powered off. Start the handset and check System → About for Simply MinUI 1.0.0 and the detected OS and device.
-4. If desired, follow `Boot Logo/README.txt` for manual TF1 artwork replacement. Back up the original BMP first. The default install leaves TF1 alone and the frontend adds no splash.
+- Anbernic RG SP.
+- Two microSD cards.
+- BaseOS 1.7.2.
+- Simply MinUI TF2 installation package.
+- Your own ROMs and any required BIOS files.
 
-## Upgrade and rollback limitations
+## 1. Prepare TF1
 
-M6.4 qualified a clean installation on a spare TF2. Upgrade migration and rollback were deferred. Preserve your existing card and a complete backup if you evaluate this release. Incremental executable replacement is unsupported.
+Download and install the RG SP version of [BaseOS 1.7.2](https://github.com/pvaibhav/BaseOS/releases/tag/v1.7.2).
+
+If you already have BaseOS 1.7.2 installed, you can continue using your existing TF1 card.
+
+## 2. Prepare TF2
+
+1. Download the Simply MinUI TF2 ZIP from [GitHub Releases](https://github.com/SimplyTui/simply-minui/releases) once available.
+2. Extract the ZIP contents directly to the root of your formatted TF2 microSD card.
+3. Ensure all files and folders are included, including the hidden `.system` folder.
+4. Add your games to the appropriate folders within `Roms`.
+5. Add any required BIOS files to the `Bios` folder.
+6. Safely eject the microSD card.
+
+If you are copying extracted files manually on a Mac, press Command + Shift + Period in Finder to reveal hidden files.
+
+## 3. Start Simply MinUI
+
+1. Ensure your RG SP is powered off.
+2. Insert both microSD cards.
+3. Power on your device.
+
+Simply MinUI will launch automatically.
+
+To confirm your installation, open System > About.
+
+## 4. Optional boot logo
+
+Simply MinUI includes an optional replacement for the BaseOS boot logo.
+
+Follow the instructions in `Boot Logo/README.txt` to install it.
+
+Back up your original boot logo before replacing it. This step is entirely optional and is not required to run Simply MinUI.
+
+## Updating and returning to your previous installation
+
+A fresh TF2 installation is recommended.
+
+If you are moving from another frontend or an earlier installation, use a spare microSD card and retain your existing card as a backup.
+
+Upgrade migration and rollback have not yet been verified. Incremental updates are not currently supported.
+
+## Support
+
+- [Supported configurations](COMPATIBILITY.md)
+- [Release notes](RELEASE-v1.0.0.md)
+- [Report an issue](https://github.com/SimplyTui/simply-minui/issues)
+
+## Release availability
+
+The Simply MinUI TF2 installation package is awaiting public release.
