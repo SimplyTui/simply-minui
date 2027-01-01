@@ -37,3 +37,13 @@ workspace/hash.txt
 workspace/readmes
 
 FAKESD
+# Local cards, distribution outputs and private development files
+/Development/
+/Releases/
+/Roms/
+/Bios/
+/Saves/
+/.userdata/
+/System/logs/
+.DS_Store
+*.heic
