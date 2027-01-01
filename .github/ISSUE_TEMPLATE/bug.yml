@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem on a supported configuration
+title: "[Bug] "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Simply MinUI version, BaseOS version and device model
+      description: Find these in System → About.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the affected screen or core, and whether you used a clean install or upgrade.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted evidence
+      description: Share only relevant logs or screenshots. Omit ROMs, BIOS files, saves, personal paths and card images.
