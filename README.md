@@ -14,16 +14,16 @@ Captured on the Anbernic RG SP running Simply MinUI 1.0.0.
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="docs/images/screenshots/collections-light.png" alt="Collections · Light" width="360"><br><sub>Collections · Light</sub></td>
-    <td align="center" width="50%"><img src="docs/images/screenshots/focus-mode-games-light.png" alt="Focus Mode · curated games" width="360"><br><sub>Focus Mode · curated games</sub></td>
+    <td align="center" width="50%"><img src="docs/images/screenshots/system-settings-dark.png" alt="System settings · Dark" width="360"><br><sub>System settings · Dark</sub></td>
+    <td align="center" width="50%"><img src="docs/images/screenshots/system-settings-light.png" alt="System settings · Light" width="360"><br><sub>System settings · Light</sub></td>
   </tr>
   <tr>
     <td align="center" width="50%"><img src="docs/images/screenshots/recently-played-dark.png" alt="Recently Played · Dark" width="360"><br><sub>Recently Played · Dark</sub></td>
     <td align="center" width="50%"><img src="docs/images/screenshots/recently-played-light.png" alt="Recently Played · Light" width="360"><br><sub>Recently Played · Light</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="docs/images/screenshots/system-settings-dark.png" alt="System settings · Dark" width="360"><br><sub>System settings · Dark</sub></td>
-    <td align="center" width="50%"><img src="docs/images/screenshots/system-settings-light.png" alt="System settings · Light" width="360"><br><sub>System settings · Light</sub></td>
+    <td align="center" width="50%"><img src="docs/images/screenshots/collections-light.png" alt="Collections · Light" width="360"><br><sub>Collections · Light</sub></td>
+    <td align="center" width="50%"><img src="docs/images/screenshots/focus-mode-games-light.png" alt="Focus Mode · curated games" width="360"><br><sub>Focus Mode · curated games</sub></td>
   </tr>
 </table>
 
